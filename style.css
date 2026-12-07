@@ -44,7 +44,7 @@ h1,h2,h3{font-family:var(--serif);line-height:1.15;font-weight:700}
 .hamburguer[aria-expanded="true"] span:nth-child(3){transform:translateY(-8px) rotate(-45deg)}
 
 /* Hero */
-.hero{min-height:100vh;display:flex;align-items:center;position:relative;color:var(--creme);background:var(--preto) center/cover no-repeat}
+.hero{min-height:100vh;display:flex;align-items:center;position:relative;color:var(--creme);background:var(--preto);overflow:hidden}\n.imagem-fundo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0}\n.hero .imagem-fundo{z-index:0}\n.hero::before{z-index:1}\n.hero .container{z-index:2}
 .hero::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(23,19,17,.92) 0%,rgba(23,19,17,.65) 45%,rgba(23,19,17,.15) 100%)}
 .hero .container{position:relative}
 .hero-texto{max-width:640px}
@@ -92,9 +92,9 @@ h1,h2,h3{font-family:var(--serif);line-height:1.15;font-weight:700}
 .foto-vazia{display:grid;place-items:center;color:var(--dourado);font-size:.85rem;text-align:center;padding:1rem;height:100%;background:repeating-linear-gradient(45deg,var(--cafe) 0 12px,var(--marrom) 12px 24px)}
 
 /* Banner cidade */
-.banner{position:relative;min-height:70vh;display:grid;place-items:center;text-align:center;color:var(--creme);background:var(--preto) center/cover fixed}
-.banner::before{content:"";position:absolute;inset:0;background:rgba(23,19,17,.68)}
-.banner .container{position:relative;max-width:760px}
+.banner{position:relative;min-height:70vh;display:grid;place-items:center;text-align:center;color:var(--creme);background:var(--preto);overflow:hidden}\n.banner .imagem-fundo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0}
+.banner::before{content:"";position:absolute;inset:0;background:rgba(23,19,17,.68);z-index:1}
+.banner .container{position:relative;z-index:2;max-width:760px}
 .banner h2{font-size:clamp(2.2rem,5vw,3.8rem)}
 
 /* Linha do tempo */
@@ -115,7 +115,7 @@ h1,h2,h3{font-family:var(--serif);line-height:1.15;font-weight:700}
 
 /* Mapa */
 .mapa{border-radius:var(--raio);overflow:hidden;box-shadow:var(--sombra);margin-top:2.5rem;aspect-ratio:16/7}
-.mapa iframe{width:100%;height:100%;border:0}
+.foto-mapa-cidade{margin-top:2rem}\n.foto-mapa-cidade img{width:100%;height:auto;aspect-ratio:16/7;object-fit:cover}\n.avatar{object-fit:cover}
 
 /* Fontes */
 .categoria{margin-top:3rem}
@@ -150,7 +150,7 @@ h1,h2,h3{font-family:var(--serif);line-height:1.15;font-weight:700}
   .linha::before,.etapa::before{left:20px}
   .etapa{gap:1.5rem;padding-left:50px}
   .etapa:nth-child(even) .etapa-foto{order:0}
-  .banner{background-attachment:scroll}
+
   .mapa{aspect-ratio:4/5}
   .hero::before{background:linear-gradient(180deg,rgba(23,19,17,.5),rgba(23,19,17,.92))}
 }
